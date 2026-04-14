@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://2cxj6vy844vu"]
+
+[ext_resource type="Script" uid="uid://djrudr8lxoonk" path="res://mainmenu.gd" id="1_5mbse"]
+
+[node name="Node2D" type="Node2D" unique_id=1719166767]
+script = ExtResource("1_5mbse")
+
+[node name="Button" type="Button" parent="." unique_id=1914447320]
+offset_left = 448.99997
+offset_top = 235.00002
+offset_right = 639.0
+offset_bottom = 269.0
+scale = Vector2(1.16, 1.6800001)
+text = "Play"
+
+[node name="Button2" type="Button" parent="." unique_id=1657446955]
+offset_left = 449.0
+offset_top = 308.0
+offset_right = 639.0
+offset_bottom = 342.0
+scale = Vector2(1.16, 1.6800001)
+text = "doesn't work lol"
+
+[node name="Button3" type="Button" parent="." unique_id=223678919]
+offset_left = 449.0
+offset_top = 380.0
+offset_right = 639.0
+offset_bottom = 414.0
+scale = Vector2(1.16, 1.6800001)
+text = "Exit"
+
+[connection signal="pressed" from="Button" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_close_pressed"]
